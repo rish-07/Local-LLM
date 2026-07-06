@@ -111,13 +111,13 @@ or not) gets written to `results/query_log.csv`.
 ## Screenshots
 
 **User Interface:**
-![UI](screenshorts\UI.png)
+![UI](screenshorts/UI.png)
 
 **Prompt | response | Quality grading :**
-![Prompt | response | Quality grading ](screenshorts\prompt-and-response.png)
+![Prompt | response | Quality grading ](screenshorts/prompt-and-response.png)
 
 **Query History Table:**
-![Query history](screenshorts\Query-history.png)
+![Query history](screenshorts/Query-history.png)
 
 ### Takeaway
 - Gemma 4 (e2b) shows no awareness of events from 2026 onward, consistent with its training cutoff.
